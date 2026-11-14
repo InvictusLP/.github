@@ -1,0 +1,6 @@
+{
+  "name": "INVICTUS Node CI",
+  "description": "Typecheck, lint and test on every pull request and on the default branch.",
+  "iconName": "octicon-check-circle",
+  "categories": ["JavaScript", "TypeScript"]
+}
