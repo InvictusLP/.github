@@ -1,0 +1,53 @@
+name: Bug
+description: Something behaves differently from what it should.
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        If funds or user data are at risk, or the product is down, this is an incident: follow the incident runbook
+        instead.
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - SEV3 minor
+        - SEV2 major feature down or degraded
+        - SEV1 funds or user data at risk, or the product down
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Error text, logs or screenshots. Remove keys, tokens and other users' data.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Environment (local, staging, production), commit or version, chain, browser and wallet if relevant.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: It can sign, move funds or expose a key or personal data

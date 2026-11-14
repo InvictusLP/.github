@@ -1,0 +1,25 @@
+name: Debt
+description: A shortcut taken on purpose, with its reason and the trigger to pay it.
+title: "debt: "
+labels: [debt]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What was left undone
+      description: Link the pull request or the code (file:line).
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it was taken
+    validations:
+      required: true
+  - type: textarea
+    id: trigger
+    attributes:
+      label: Trigger to pay it
+      description: The event or threshold that makes it due, for example "before 1.0".
+    validations:
+      required: true

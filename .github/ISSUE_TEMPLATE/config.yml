@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Incident (SEV1 or SEV2)
+    url: https://github.com/InvictusLP/handbook/blob/main/operations/incidents.md
+    about: Funds or user data at risk, or the product or a major feature down. Follow the incident runbook.
+  - name: Security policy
+    url: https://github.com/InvictusLP/.github/blob/main/SECURITY.md
+    about: Report a vulnerability without making it public.

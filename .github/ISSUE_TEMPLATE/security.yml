@@ -1,0 +1,29 @@
+name: Security (members only)
+description: A vulnerability, reported inside a private repository.
+title: "security: "
+labels: [security, safety]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Only inside a private repository. Never paste keys, seed phrases, tokens or other users' data. If it is being
+        exploited now, open an incident (SEV1).
+  - type: textarea
+    id: affected
+    attributes:
+      label: What is affected
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: What an attacker gains and what it needs first.
+    validations:
+      required: true
