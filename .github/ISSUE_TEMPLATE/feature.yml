@@ -5,7 +5,7 @@ labels: [feature]
 body:
   - type: markdown
     attributes:
-      value: A choice that is costly to reverse is an ADR in InvictusLP/invictus-specs, not an issue.
+      value: A choice that is costly to reverse is an ADR in InvictusLP/specs, not an issue.
   - type: textarea
     id: problem
     attributes:

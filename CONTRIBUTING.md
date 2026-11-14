@@ -1,7 +1,7 @@
 # Contributing
 
 The default workflow for every InvictusLP repository. A repository's own `CONTRIBUTING.md` and `AGENTS.md` narrow
-these rules and win where they differ; [invictus-app](https://github.com/InvictusLP/invictus-app/blob/main/CONTRIBUTING.md)
+these rules and win where they differ; [invictus](https://github.com/InvictusLP/invictus/blob/main/CONTRIBUTING.md)
 has the strictest ones.
 
 ## Before you start
@@ -9,7 +9,7 @@ has the strictest ones.
 - Every change has an issue. Open one with a template, or pick one labelled `good first issue`.
 - Read the repository's `README.md` and the `AGENTS.md` nearest to the code you change.
 - A choice that is costly to reverse (keys, money, trust boundaries, stored data identity) is an ADR in
-  [invictus-specs](https://github.com/InvictusLP/invictus-specs) before it is code.
+  [specs](https://github.com/InvictusLP/specs) before it is code.
 
 ## Branches and commits
 
