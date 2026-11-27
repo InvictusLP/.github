@@ -1,10 +1,10 @@
 <!-- Org profile for github.com/InvictusLP. Lives in the InvictusLP/.github repo at profile/README.md. -->
 
-# Invictus & Demeter — AI-assisted concentrated liquidity on BNB Chain
+# Invictus: AI-assisted concentrated liquidity on BNB Chain
 
 **Invictus** lets anyone provide concentrated liquidity (Uniswap v3 / PancakeSwap v3 & v4) from **Telegram** or the **web**, without wrestling with tick math, range calculators, or block explorers. Pick a token, choose a pool and amount, and the platform handles approvals, funding swaps, minting, and live PnL tracking.
 
-For **BNB Hack Bangkok 2026**, we shipped **BNB Chain (Chain ID 56)** support, an **in-app AI LP research agent** on the web dashboard, and **Demeter** — a conversational ReAct AI LP & RWA agent in Telegram (`grammY`) backed by deterministic breakeven math, **CoinMarketCap**, and **Cournot Intelligence Oracle**.
+For **BNB Hack Bangkok 2026**, we shipped **BNB Chain (Chain ID 56)** support, an **in-app AI LP research agent** on the web dashboard, and **Demeter**: a conversational ReAct AI LP & RWA agent in Telegram (`grammY`) backed by deterministic breakeven math, **CoinMarketCap**, and **Cournot Intelligence Oracle**.
 
 **Neither AI agent ever moves funds on its own.** Positions open or close only after a user reviews the plan and explicitly confirms it.
 
@@ -25,9 +25,9 @@ Concentrated liquidity earns far more fees than full-range LP, but only if you p
 ## What we built
 
 - **One-message LP (`hackathon-web` & `hackathon-telegram`).** Paste a contract address, pick a pool, set an amount and range, and let one flow handle approvals, the funding swap, and the mint with live progress updates.
-- **Demeter — ReAct AI LP & RWA Agent (`demeter`).** A conversational `grammY` Telegram agent built for **BNB Chain (56)** across PancakeSwap v3/v4, Uniswap v3, Thena, and **Ondo RWA tokenized stocks** (`NVDAon`, `AAPLon`, `TSLAon`, and more).
+- **Demeter: ReAct AI LP & RWA Agent (`demeter`).** A conversational `grammY` Telegram agent built for **BNB Chain (56)** across PancakeSwap v3/v4, Uniswap v3, Thena, and **Ondo RWA tokenized stocks** (`NVDAon`, `AAPLon`, `TSLAon`, and more).
   - Pulls live quotes from **CoinMarketCap**, optional downside probabilities from **Cournot Intelligence Oracle**, and on-chain safety/orderflow signals from **GoPlus Security**, **GeckoTerminal**, **DexScreener**, and **DefiLlama**.
-  - Enforces deterministic math gates in code — including a breakeven volatility gate ($\sigma^* = \sqrt{8 f \tau}$) and US equity session / weekend gap-risk floors for RWA pairs — so the LLM explains the trade-off while code sets the bounds.
+  - Enforces deterministic math gates in code, including a breakeven volatility gate ($\sigma^* = \sqrt{8 f \tau}$) and US equity session / weekend gap-risk floors for RWA pairs, so the LLM explains the trade-off while code sets the bounds.
   - Supports shadow **Paper Mode** (`/paper`) for testing strategies with zero real funds, 4-layer memory, and one-tap **Confirm / Cancel** execution via `hackathon-backend` or standalone BSC routing.
 - **AI LP Research Agent (`hackathon-backend` & `hackathon-web`).** On any pool page, click **Analyze with AI**. The model (`xAI Grok` tool calling) inspects only the evidence it needs:
 
