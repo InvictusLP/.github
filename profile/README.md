@@ -10,6 +10,7 @@ During this hackathon we added **BNB Chain (56)** and an **AI LP research agent*
 |---|---|
 | 🌐 **Live app** | `https://lpinvictus.com/` |
 | 🤖 **Telegram bot** | `https://t.me/@lpinvictus_bot` |
+| 📘 **Docs** | `https://docs.lpinvictus.com/` |
 | 🎬 **Demo video** | `https://drive.google.com/file/d/1mDKtM11jrkipiewDmAQbbO9rHvgogDsS/view?usp=drive_link` |
 | 🔗 **BNB mainnet proof** | open LP: `https://bscscan.com/tx/0x5ed782b180817a3263d388b21132cceebc75b52debaf3147e2fcc9bc3077437c`<br>close LP: `https://bscscan.com/tx/0xf19be1ed59ef19b24b5e310785502b2714e61eb9f869651a1bf3d1be1493af14` |
 
