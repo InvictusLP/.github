@@ -5,7 +5,7 @@ labels: [feature]
 body:
   - type: markdown
     attributes:
-      value: A choice that is costly to reverse is an ADR in InvictusLP/specs, not an issue.
+      value: Record decisions that are costly to reverse in the affected repository before implementation.
   - type: textarea
     id: problem
     attributes:

@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: >-
-        If funds or user data are at risk, or the product is down, this is an incident: follow the incident runbook
-        instead.
+        If funds or user data are at risk, or the product is down, follow your team's incident runbook.
+        For vulnerabilities, use the private reporting instructions in the Security policy.
   - type: dropdown
     id: severity
     attributes:
